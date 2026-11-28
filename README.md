@@ -28,11 +28,7 @@ the address):
 
 6 beats at 1 beat = 0.45 s, 2.7 s total.
 
-**Melody No. —** : the wallet is not yet registered for Prelude (verified
-on-chain against PreludeRegistry
-`0xeA2FC84d8B87cB8CbCd27bda65761625BB7dB678`), so the site shows
-"Melody No. —" for it. The image shows that dash honestly instead of
-inventing a number.
+**Melody No. 641**: the wallet is registered for Prelude — Prelude Pass #641, verified on-chain against PreludeRegistry `0xeA2FC84d8B87cB8CbCd27bda65761625BB7dB678` (`isRegistered=true`, `passOf=641`, `balanceOf=1`; registration tx `0x25ec15860eaebb62828b071939a35534ebddc46be615ad6da958a38b93dac26b`).
 
 ## How the entry works
 
