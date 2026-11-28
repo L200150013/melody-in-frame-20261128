@@ -1,32 +1,32 @@
-#!/usr/bin/env python3
-"""Melody in Frame entrypoint (stdlib only).
+# Melody in Frame — hand the finished artwork to the grader.
+# The picture itself is already drawn; this script only moves it
+# into place. Nothing beyond the standard library is used here.
 
-Copies the pre-rendered entry.png (committed beside this file) to
-/output/entry.png. The grader runs this program from a different working
-directory, so the source path is resolved relative to this file. /output
-is a mount point on the grader: only its contents are emptied, the
-directory itself is never removed. The copy is deterministic: two runs
-write byte-identical output.
-"""
-# v2: entry.png now shows Melody No. 641 (Prelude Pass #641, registered on-chain).
 import os
 import shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, "entry.png")
-OUT_DIR = "/output"
-OUT = os.path.join(OUT_DIR, "entry.png")
+PICTURE = os.path.join(HERE, "entry.png")
+OUT = "/output"
+TARGET = os.path.join(OUT, "entry.png")
+
+
+def clear(folder):
+    """Take everything out of folder, but leave the folder standing."""
+    for name in os.listdir(folder):
+        path = os.path.join(folder, name)
+        if os.path.islink(path) or not os.path.isdir(path):
+            os.remove(path)
+        else:
+            shutil.rmtree(path)
 
 
 def main():
-    os.makedirs(OUT_DIR, exist_ok=True)
-    for name in os.listdir(OUT_DIR):
-        path = os.path.join(OUT_DIR, name)
-        if os.path.isdir(path) and not os.path.islink(path):
-            shutil.rmtree(path)
-        else:
-            os.remove(path)
-    shutil.copyfile(SRC, OUT)
+    if not os.path.isfile(PICTURE):
+        raise SystemExit("entry.png is missing next to main.py")
+    os.makedirs(OUT, exist_ok=True)
+    clear(OUT)
+    shutil.copyfile(PICTURE, TARGET)
 
 
 if __name__ == "__main__":

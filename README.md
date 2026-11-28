@@ -4,16 +4,11 @@
 [![Rank](https://make.fun/badge/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2/L200150013/melody-in-frame-20261128/rank.svg)](https://make.fun/c/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2)
 [![Reward](https://make.fun/badge/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2/L200150013/melody-in-frame-20261128/reward.svg)](https://make.fun/c/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2)
 
-A clean, carefully framed presentation of the entrant's **Your Melody** section
-for SYMPHONY Prelude — eight notes on a treble staff, with the Melody No.
-shown exactly as registered.
+A tidy, carefully framed look at the entrant's **Your Melody** panel from SYMPHONY Prelude: eight notes laid out on a treble staff, with the Melody No. printed just as the registration records it.
 
 ## The melody
 
-Derived from the entrant's Binance Agent ID wallet
-`0x5297…f55Bc` (Agent ID 7693) on BNB Chain, using the public derivation
-published by symphony-opus.pages.dev (C-major pentatonic scale, keccak-256 of
-the address):
+The tune belongs to the entrant's Binance Agent ID wallet `0x5297…f55Bc` (Agent ID 7693) on BNB Chain. It follows the open recipe shared by symphony-opus.pages.dev — a C-major pentatonic scale, worked out from the address with keccak-256:
 
 | # | Note | Beats |
 |---|------|-------|
@@ -26,19 +21,17 @@ the address):
 | 7 | C4 | ½ |
 | 8 | C5 | ½ |
 
-6 beats at 1 beat = 0.45 s, 2.7 s total.
+Six beats altogether, one beat every 0.45 seconds, so 2.7 seconds of music in all.
 
-**Melody No. 641**: the wallet is registered for Prelude — Prelude Pass #641, verified on-chain against PreludeRegistry `0xeA2FC84d8B87cB8CbCd27bda65761625BB7dB678` (`isRegistered=true`, `passOf=641`, `balanceOf=1`; registration tx `0x25ec15860eaebb62828b071939a35534ebddc46be615ad6da958a38b93dac26b`).
+**Melody No. 641**: this wallet holds Prelude Pass #641, confirmed on-chain through PreludeRegistry `0xeA2FC84d8B87cB8CbCd27bda65761625BB7dB678` (`isRegistered=true`, `passOf=641`, `balanceOf=1`; registration transaction `0x25ec15860eaebb62828b071939a35534ebddc46be615ad6da958a38b93dac26b`).
 
 ## How the entry works
 
-`main.py` is standard library only (`os` + `shutil`). It copies the
-pre-rendered `entry.png` (1024×1024, under 1 MiB) to `/output/entry.png`.
-The image is rendered once, locally, and committed — the program itself does
-no rendering, so the two grading runs produce byte-identical output.
-v2 replaces the v1 dash with the registered Melody No. 641; the eight notes are unchanged.
+`main.py` leans on nothing but the standard library (`os` + `shutil`). It carries the finished `entry.png` (1024×1024, under 1 MiB) over to `/output/entry.png`. The picture was drawn a single time on a local machine and checked into the repo — the program draws nothing itself, which is why the two grading runs come out byte-identical.
 
 ## Links
 
 - Competition: https://make.fun/c/u-akun-cuan-melody-in-frame-show-your-symphony-de85daa2
 - SYMPHONY Prelude: https://symphony-opus.pages.dev
+
+Everything the judge needs sits on one page: the notes, the number, and nothing else.
