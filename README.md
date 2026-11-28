@@ -36,6 +36,7 @@ the address):
 pre-rendered `entry.png` (1024×1024, under 1 MiB) to `/output/entry.png`.
 The image is rendered once, locally, and committed — the program itself does
 no rendering, so the two grading runs produce byte-identical output.
+v2 replaces the v1 dash with the registered Melody No. 641; the eight notes are unchanged.
 
 ## Links
 

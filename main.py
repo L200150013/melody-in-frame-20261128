@@ -8,6 +8,7 @@ is a mount point on the grader: only its contents are emptied, the
 directory itself is never removed. The copy is deterministic: two runs
 write byte-identical output.
 """
+# v2: entry.png now shows Melody No. 641 (Prelude Pass #641, registered on-chain).
 import os
 import shutil
 
